@@ -1,0 +1,6 @@
+{
+  "issuer": "https://vibesaraf.github.io",
+  "jwks_uri": "https://vibesaraf.github.io/.well-known/jwks.json",
+  "client_name": "vibesaraf",
+  "logo_uri": "https://avatars.githubusercontent.com/u/71706773?v=4"
+}

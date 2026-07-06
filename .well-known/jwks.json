@@ -1,0 +1,16 @@
+{
+  "keys": [
+    {
+      "crv": "Ed25519",
+      "x": "WojpjtJfy-ZQCd9qaiXFrSrw8RWtQetbL-BklY9pJHA",
+      "kty": "OKP",
+      "kid": "2026-07-06_f2e",
+      "alg": "EdDSA",
+      "use": "sig",
+      "aauth": {
+        "device": "lrin-eng-66",
+        "created": "2026-07-06"
+      }
+    }
+  ]
+}
